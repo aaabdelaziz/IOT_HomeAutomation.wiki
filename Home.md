@@ -55,11 +55,10 @@
                      │  MQTT (Wi-Fi)
                      ▼
 ┌─────────────────────────────────────────────────────────────┐
-│              ESP32 FIRMWARE (Arduino / ESP-IDF)             │
+│              ESP32 FIRMWARE (ESP-IDF)                       │
 │       GPIO → Relay Module → Lamp / Dimmer Circuit           │
 └─────────────────────────────────────────────────────────────┘
 ```
-
 
 
 ![Future System Architecture Overview](https://github.com/aaabdelaziz/IOT_HomeAutomation/blob/main/imags/system_arc.png)
@@ -103,7 +102,7 @@
  
 ### Firmware Stack
  
-- **Language:** C++ (Arduino framework) or C (ESP-IDF)
+- **Language:** C++ or C (ESP-IDF)
 - **Libraries:**
   - `PubSubClient` — MQTT client
   - `ArduinoJson` — JSON payload parsing
