@@ -59,6 +59,9 @@
 │       GPIO → Relay Module → Lamp / Dimmer Circuit           │
 └─────────────────────────────────────────────────────────────┘
 ```
+
+<img width="1358" height="768" alt="Gemini_Generated_Image_351xf351xf351xf3" src="https://github.com/user-attachments/assets/8943ee70-d12c-4366-b28f-ddd5e2daaadb" />
+
  
 ### Component Summary
  
