@@ -55,7 +55,7 @@
                      │  MQTT (Wi-Fi)
                      ▼
 ┌─────────────────────────────────────────────────────────────┐
-│              ESP32 FIRMWARE (Arduino / ESP-IDF)              │
+│              ESP32 FIRMWARE (Arduino / ESP-IDF)             │
 │       GPIO → Relay Module → Lamp / Dimmer Circuit           │
 └─────────────────────────────────────────────────────────────┘
 ```
