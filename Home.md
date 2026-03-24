@@ -60,8 +60,10 @@
 └─────────────────────────────────────────────────────────────┘
 ```
 
-<img width="1358" height="768" alt="Gemini_Generated_Image_351xf351xf351xf3" src="
-![](https://github.com/aaabdelaziz/IOT_HomeAutomation/blob/main/imags/system_arc.png)" />
+
+
+![Future System Architecture Overview](https://github.com/aaabdelaziz/IOT_HomeAutomation/blob/main/imags/system_arc.png)
+
 
  
 ### Component Summary
