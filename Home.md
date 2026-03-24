@@ -198,8 +198,8 @@ Used **only for initial provisioning** (first-time Wi-Fi setup):
 ---
  
 ## 5. Backend / Broker Infrastructure
- 
-### Option A — Local Broker (Recommended for Privacy)
+ I'm going to build two backend solutions 
+### PartA— Local Broker (Recommended for Privacy)
  
 Run Mosquitto on a Raspberry Pi or home server:
  
@@ -223,7 +223,7 @@ allow_anonymous false
 password_file /etc/mosquitto/passwd
 ```
  
-### Option B — Cloud Broker
+### Part B — Cloud Broker
  
 For remote access outside the home network:
  
