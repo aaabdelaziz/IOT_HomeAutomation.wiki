@@ -234,7 +234,7 @@ For remote access outside the home network:
 | **AWS IoT Core** | 500K messages/month | Enterprise-grade |
 | **Mosquitto on VPS** | Self-hosted | Full control |
  
-### Home Assistant Integration (Optional)
+### Home Assistant Integration
  
 This project is compatible with **Home Assistant** via its native MQTT integration — allowing dashboard creation, automations, and voice control (Alexa / Google Home) with no additional code.
  
