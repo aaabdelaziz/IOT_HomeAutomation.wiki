@@ -1,4 +1,3 @@
-# System Architecture
 
 ![System Architecture Diagram](../../firmware/imags/system_arc.png)
 
